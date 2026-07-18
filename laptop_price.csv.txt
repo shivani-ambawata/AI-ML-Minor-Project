@@ -1,0 +1,11 @@
+Brand,RAM_GB,Storage_SSD,Processor_Core,Price_INR
+HP,8,256,5,44500
+Dell,4,128,3,28200
+Lenovo,16,512,7,65100
+Asus,8,256,5,41800
+Apple,16,512,7,85300
+HP,16,512,7,62000
+Dell,8,256,5,46000
+Lenovo,8,256,5,43000
+Asus,4,128,3,26500
+Apple,8,256,5,68000
